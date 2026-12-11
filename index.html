@@ -1,1 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Maison Aura — The Beauty Studio</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link media="print" id="fonts" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Figtree:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/entrance.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="prog">
+</div>
+<div id="cur">
+</div>
+<a id="wa" href="https://wa.me/919876543210?text=Hi%20Maison%20Aura%2C%20I%27d%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">Book on WhatsApp</a>
+<nav>
+<button class="logo" data-action="go-home">Maison Aura</button>
+<ul>
+<li>
+<button data-action="go-reception">Reception</button>
+</li>
+<li>
+<button data-action="go-crafts">Barber &amp; Stylist</button>
+</li>
+<li>
+<button data-action="go-gallery-tab-g">Gallery</button>
+</li>
+<li>
+<button data-action="go-gallery-tab-a">About</button>
+</li>
+<li>
+<button data-action="go-gallery-tab-r">Reviews</button>
+</li>
+<li>
+<button class="btn" data-action="openbook">Book</button>
+</li>
+</ul>
+</nav>
+<div id="dots">
+</div>
+<div id="stage">
+<div id="world">
+<video id="v0" muted playsinline preload="none">
+</video>
+<video id="v1" muted playsinline preload="none">
+</video>
+<video id="v2" muted playsinline preload="none">
+</video>
+</div>
+</div>
 
+<section class="panel show" id="p-home">
+<h1 aria-label="Maison Aura">
+<span data-layout="title-first">Maison</span> <span data-layout="title-last">Aura</span>
+</h1>
+<p>A beauty studio in Mumbai. Scroll to walk in.</p>
+<div class="row">
+<button class="btn" data-action="go-reception">Walk in</button>
+<button class="btn o" data-action="openbook">Book an appointment</button>
+</div>
+<div class="hint">Scroll down</div>
+</section>
+
+<section class="panel" id="p-rec">
+<h2>Welcome. Let’s get you booked.</h2>
+<p>Aria runs our front desk. She’ll find you a time, match you with the right chair and answer anything else.</p>
+<p class="mut" data-layout="space-small">Open daily 10:00–20:00 · Bandra, Mumbai</p>
+<div class="row">
+<button class="btn" data-action="openbook">Book an appointment</button>
+<button class="btn o" data-action="go-crafts">See the chairs</button>
+</div>
+</section>
+
+<section class="panel" id="p-cr">
+<h2>Two doorways, two crafts</h2>
+<p>Choose the arch that fits your visit.</p>
+<div class="two">
+<div class="arch">
+<h3>Barber</h3>
+<p>Sharp cuts, hot-towel shaves, beard sculpting.</p>
+<ul>
+<li>Classic cut<span>₹600</span>
+</li>
+<li>Skin fade<span>₹800</span>
+</li>
+<li>Beard &amp; shave<span>₹500</span>
+</li>
+</ul>
+<div class="row" data-layout="center-row">
+<button class="btn o" data-action="openbook-barber">Book barber</button>
+</div>
+</div>
+<div class="arch">
+<h3>Stylist</h3>
+<p>Colour, cut and finish with a private mirror.</p>
+<ul>
+<li>Cut &amp; style<span>₹1,200</span>
+</li>
+<li>Balayage<span>₹6,500</span>
+</li>
+<li>Bridal<span>₹15,000</span>
+</li>
+</ul>
+<div class="row" data-layout="center-row">
+<button class="btn o" data-action="openbook-stylist">Book stylist</button>
+</div>
+</div>
+</div>
+</section>
+
+<section class="panel" id="p-sty">
+<h2>Meet your stylist</h2>
+<p>Arjun has styled in Mumbai for twelve years. Each visit starts with a ten-minute consultation, so you leave with a look you can recreate at home.</p>
+<p class="mut" data-layout="space-medium">Specialties: layered cuts, colour correction, bridal.</p>
+<div class="row">
+<button class="btn" data-action="openbook-stylist">Book with Arjun</button>
+<button class="btn o" data-action="go-gallery-tab-g">See the gallery</button>
+</div>
+</section>
+
+<section class="panel" id="p-gal">
+<div class="tabs">
+<button class="btn o on" id="tg" data-action="tab-g">Gallery</button>
+<button class="btn o" id="ta" data-action="tab-a">About</button>
+<button class="btn o" id="tr" data-action="tab-r">Reviews</button>
+<button class="btn o" id="tv" data-action="tab-v">Visit</button>
+</div>
+<div id="s-g">
+<h2>The studio</h2>
+<div class="grid" id="grid">
+</div>
+</div>
+<div id="s-a" hidden>
+<h2>About Maison Aura</h2>
+<p>We opened in 2019 with two chairs and a belief that a salon should feel like an exhale. Marble, brass and warm wood keep things quiet; the team keeps things precise.</p>
+<p data-layout="space-medium">Every guest gets a consultation, a patch test where needed and products chosen for their hair, not our shelves.</p>
+</div>
+<div id="s-r" hidden>
+<h2 id="avg">
+</h2>
+<div id="revs">
+</div>
+<details data-layout="space-large">
+<summary data-layout="clickable">Write a review</summary>
+<input id="rn" aria-label="Your name" placeholder="Your name">
+<select id="rs" aria-label="Stars">
+<option>5</option>
+<option>4</option>
+<option>3</option>
+<option>2</option>
+<option>1</option>
+</select>
+<textarea id="rt" rows="3" aria-label="Your review" placeholder="Your experience">
+</textarea>
+<div class="row">
+<button class="btn" data-action="addrev">Post review</button>
+</div>
+</details>
+</div>
+<div id="s-v" hidden>
+<h2>Visit us</h2>
+<p>14 Linking Road, Bandra West, Mumbai 400050<br>Open daily 10:00–20:00<br>+91 98765 43210 · hello@maisonaura.in</p>
+</div>
+<div class="row">
+<button class="btn" data-action="openbook">Book an appointment</button>
+<button class="btn o" data-action="go-home">Back to entrance</button>
+</div>
+</section>
+
+<div id="modal" role="dialog" aria-modal="true">
+<div class="box" id="mbox">
+</div>
+</div>
+<div id="lb" data-action="this-classlist-remove-show">
+<div class="big" id="big">
+</div>
+</div>
+<div id="track">
+</div>
+<script src="script.js">
+</script>
+</body>
+</html>
